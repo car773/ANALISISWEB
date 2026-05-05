@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recomendación | A1 Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .glass-effect { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 1.5rem; }
+    </style>
+</head>
+<body class="bg-slate-50 flex flex-col min-h-screen font-sans">
+
+    <nav class="fixed w-full z-50 glass-effect border-b border-slate-200">
+        <div class="container mx-auto px-6 py-5 flex justify-center items-center">
+            <div class="flex space-x-12 font-bold tracking-widest text-[10px] uppercase">
+                <a href="index.html" class="text-slate-400 hover:text-slate-900 transition">Inicio</a>
+                <a href="lighthouse.html" class="text-slate-400 hover:text-slate-900 transition">Lighthouse</a>
+                <a href="pagespeed.html" class="text-slate-400 hover:text-slate-900 transition">PageSpeed</a>
+                <a href="recomendacion.html" class="text-blue-600 border-b-2 border-blue-600">Recomendación</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto mt-32 px-6 flex-grow mb-20 max-w-5xl">
+        
+        <div class="mb-12 text-center">
+            <span class="text-blue-600 font-black text-[10px] tracking-[0.3em] uppercase">Sistemas de Gestión IT</span>
+            <h1 class="text-5xl font-black text-slate-900 mt-2 tracking-tighter italic uppercase">Recomendación</h1>
+        </div>
+
+        <div class="bg-slate-900 rounded-[2rem] shadow-2xl overflow-hidden text-white border border-slate-800">
+            <div class="p-10 md:p-16">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-12">
+                    <h2 class="text-4xl font-black tracking-tighter">A1 TRACKER</h2>
+                    <div class="bg-blue-600 text-white px-4 py-2 rounded-full text-[10px] font-black uppercase tracking-widest">
+                        Solución Integral
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-blue-400 font-bold mb-4 uppercase text-xs tracking-widest">¿Qué es A1 Tracker?</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Centralización de documentos y datos con panel de analítica, portales web, automatización del flujo de trabajo, historial de registros, notificaciones, alertas, gestión de documentos y creación de informes personalizados.
+                        </p>
+                        <p class="text-slate-400 text-sm leading-relaxed mt-4">
+                            Ofrece módulos integrados para contratos, riesgos, incidentes, reclamaciones, seguros, litigios, proyectos y activos. Es compatible con múltiples idiomas y monedas.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-blue-400 font-bold mb-4 uppercase text-xs tracking-widest">¿Quién usa A1 Tracker?</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Solución para gestión de riesgos, contratos, reclamaciones, seguros, incidentes, cumplimiento, seguridad, adquisiciones y software CRM. 
+                        </p>
+                        <p class="text-slate-400 text-sm leading-relaxed mt-4">
+                            Integración con soluciones de contabilidad, finanzas y RR. HH. e inicio de sesión único. Ofrecido en versión totalmente alojada o en instalación local.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-12 pt-8 border-t border-slate-800 flex flex-wrap gap-4">
+                    <div class="text-[10px] text-slate-500 uppercase tracking-widest">Finanzas</div>
+                    <div class="text-blue-500">•</div>
+                    <div class="text-[10px] text-slate-500 uppercase tracking-widest">Recursos Humanos</div>
+                    <div class="text-blue-500">•</div>
+                    <div class="text-[10px] text-slate-500 uppercase tracking-widest">CRM Integration</div>
+                </div>
+            </div>
+
+            <div class="bg-black p-8 md:p-16 border-t border-slate-800">
+                <div class="max-w-3xl mx-auto">
+                    <h3 class="text-center text-[10px] font-bold tracking-[0.5em] text-slate-500 mb-10 uppercase">Video Demostrativo</h3>
+                    <div class="video-container shadow-2xl">
+                        <iframe 
+                            src="https://www.youtube.com/embed/5IG-dBTmzQ0" 
+                            title="A1 Tracker Overview" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#0a0a0a] text-slate-600 py-12 mt-auto">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-[10px] tracking-[0.3em] font-bold text-white/20 uppercase">
+                    Audit Systems Framework
+                </div>
+                <div class="flex flex-wrap justify-center gap-8 text-[11px] uppercase tracking-widest font-medium">
+                    <a href="#" class="hover:text-white transition">Terms of Use</a>
+                    <a href="#" class="hover:text-white transition">Privacy & Cookies</a>
+                    <a href="#" class="hover:text-white transition">Manage Cookie Preferences</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

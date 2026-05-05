@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lighthouse Audit | Detalle Técnico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .glass-effect { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-slate-50 flex flex-col min-h-screen">
+
+    <nav class="fixed w-full z-50 glass-effect border-b border-slate-200">
+        <div class="container mx-auto px-6 py-5 flex justify-center items-center">
+            <div class="flex space-x-12 font-bold tracking-widest text-[10px] uppercase">
+                <a href="index.html" class="text-slate-400 hover:text-slate-900 transition">Inicio</a>
+                <a href="lighthouse.html" class="text-blue-600 border-b-2 border-blue-600 pb-1">Lighthouse</a>
+                <a href="pagespeed.html" class="text-slate-400 hover:text-slate-900 transition">PageSpeed</a>
+                <a href="recomendacion.html" class="text-slate-400 hover:text-slate-900 transition">Recomendación</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto mt-32 px-6 flex-grow mb-20 max-w-6xl">
+        
+        <header class="mb-12 border-b border-slate-200 pb-8">
+            <h1 class="text-5xl font-black text-slate-900 tracking-tighter italic uppercase">Lighthouse</h1>
+            <p class="text-slate-500 mt-4 text-lg max-w-3xl">
+                Lighthouse es una herramienta automatizada de código abierto diseñada para **improvisar el rendimiento, la calidad y la corrección** de tus aplicaciones web.
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center text-orange-600 font-bold">P</div>
+                    <h3 class="text-xl font-extrabold tracking-tight text-slate-800 uppercase">Performance</h3>
+                </div>
+                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                    Muestra un informe en formato **JSON o HTML** con valores estimados. Se centra en optimizar el tiempo de bloqueo total.
+                </p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold">A</div>
+                    <h3 class="text-xl font-extrabold tracking-tight text-slate-800 uppercase">Accessibility</h3>
+                </div>
+                <p class="text-slate-600 text-sm leading-relaxed mb-2 font-bold text-blue-500 uppercase tracking-tighter italic">HTML Integration</p>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Opción integrada para mejorar la aceleración de la app web y corregir vínculos irreconocibles.
+                </p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold">S</div>
+                    <h3 class="text-xl font-extrabold tracking-tight text-slate-800 uppercase">SEO</h3>
+                </div>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Verificación del cumplimiento de las sugerencias básicas de los motores de búsqueda.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 p-8 rounded-2xl shadow-xl border border-slate-900 hover:shadow-md transition text-white">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="px-4 h-8 bg-white rounded-full flex items-center justify-center text-slate-900 font-black text-[9px] tracking-[0.1em] uppercase">
+                        Best Practice
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed mb-6 italic">
+                    "Esta opción no sugiere consejos para mejorar la semántica de los controles de tu app."
+                </p>
+                <div class="border-t border-slate-700 pt-4">
+                    <h4 class="text-red-400 text-[10px] font-black uppercase mb-2 tracking-widest">Seguridad Crítica:</h4>
+                    <p class="text-sm leading-relaxed">
+                        Mejorando la aseguración haciendo que la **CSP (Content Security Policy)** sea segura contra los ataques XSS.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-[#0a0a0a] text-slate-500 py-12 border-t border-white/5 mt-auto">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-[10px] tracking-[0.3em] font-bold text-white/20 uppercase">
+                    Audit Systems Framework
+                </div>
+                <div class="flex flex-wrap justify-center gap-8 text-[11px] uppercase tracking-widest font-medium">
+                    <a href="#" class="hover:text-white transition">Terms of Use</a>
+                    <a href="#" class="hover:text-white transition">Privacy & Cookies</a>
+                    <a href="#" class="hover:text-white transition">Manage Cookie Preferences</a>
+                </div>
+            </div>
+            <div class="mt-10 pt-8 border-t border-white/5 text-center text-[10px]">
+                © 2026 AUDITORÍA IT - TODOS LOS DERECHOS RESERVADOS
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

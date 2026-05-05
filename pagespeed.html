@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageSpeed Insights | Auditoría Web</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .glass-effect { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .score-good { color: #22c55e; }
+        .score-improve { color: #f59e0b; }
+        .score-bad { color: #ef4444; }
+    </style>
+</head>
+<body class="bg-slate-50 flex flex-col min-h-screen font-sans">
+
+    <nav class="fixed w-full z-50 glass-effect border-b border-slate-200">
+        <div class="container mx-auto px-6 py-5 flex justify-center items-center">
+            <div class="flex space-x-12 font-bold tracking-widest text-[10px] uppercase">
+                <a href="index.html" class="text-slate-400 hover:text-slate-900 transition">Inicio</a>
+                <a href="lighthouse.html" class="text-slate-400 hover:text-slate-900 transition">Lighthouse</a>
+                <a href="pagespeed.html" class="text-blue-600 border-b-2 border-blue-600 pb-1">PageSpeed</a>
+                <a href="recomendacion.html" class="text-slate-400 hover:text-slate-900 transition">Recomendación</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto mt-32 px-6 flex-grow mb-20 max-w-6xl">
+        
+        <header class="mb-12 border-b border-slate-200 pb-8">
+            <div class="flex items-center gap-4 mb-4">
+                <span class="bg-blue-600 text-white px-3 py-1 rounded text-[10px] font-black uppercase tracking-widest">Google Tool</span>
+                <h1 class="text-5xl font-black text-slate-900 tracking-tighter italic uppercase">PageSpeed Insights</h1>
+            </div>
+            <p class="text-slate-600 text-lg max-w-4xl leading-relaxed">
+                Informa sobre la experiencia de una página tanto en dispositivos móviles como en ordenadores de escritorio y proporciona sugerencias sobre cómo mejorarla. Entre sus herramientas cuenta con: <span class="font-bold text-slate-800 italic">Performance, Accessibility, Best Practices y SEO.</span>
+            </p>
+        </header>
+
+        <section class="mb-12">
+            <h3 class="text-[10px] font-black text-slate-400 tracking-[0.3em] uppercase mb-6">Categorías de Calidad</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                <div class="bg-white p-4 rounded-xl border border-slate-100 shadow-sm">
+                    <span class="text-2xl font-black score-good uppercase tracking-tighter">Buena</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-100 shadow-sm">
+                    <span class="text-2xl font-black score-improve uppercase tracking-tighter text-[18px]">Necesita Mejorar</span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-100 shadow-sm">
+                    <span class="text-2xl font-black score-bad uppercase tracking-tighter">Mala</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <div class="bg-white p-10 rounded-3xl shadow-xl border border-slate-100 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-6 opacity-10">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+                </div>
+                <h3 class="text-blue-600 font-black text-[10px] tracking-widest uppercase mb-4 italic">Enfoque 01</h3>
+                <h2 class="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tighter italic">Performance</h2>
+                <div class="space-y-6 text-slate-600">
+                    <p class="text-sm leading-relaxed">
+                        Muestra el tiempo de **reducción en la ejecución del JavaScript**, factor crítico para la interactividad.
+                    </p>
+                    <div class="bg-slate-900 p-6 rounded-2xl text-white">
+                        <p class="text-xs text-slate-400 uppercase tracking-widest mb-2">Minimización del trabajo:</p>
+                        <div class="flex items-end gap-2">
+                            <span class="text-4xl font-black text-blue-400">4.9 s</span>
+                            <span class="text-xs text-slate-500 mb-2 uppercase">Hilo Principal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-10 rounded-3xl shadow-xl border border-slate-100 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-6 opacity-10">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4M12 16h.01"></path></svg>
+                </div>
+                <h3 class="text-blue-600 font-black text-[10px] tracking-widest uppercase mb-4 italic">Enfoque 02</h3>
+                <h2 class="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tighter italic">Accessibility</h2>
+                <div class="space-y-6 text-slate-600">
+                    <p class="text-sm leading-relaxed">
+                        Precisa una identificación diferencial acerca del fondo y los colores.
+                    </p>
+                    <div class="bg-orange-50 border border-orange-100 p-6 rounded-2xl">
+                        <p class="text-orange-800 text-sm font-medium italic">
+                            "Los colores de fondo no tienen suficiente contraste, afectando la legibilidad de la página."
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-[#0a0a0a] text-slate-500 py-12 mt-auto border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-[10px] tracking-[0.3em] font-bold text-white/20 uppercase italic">
+                    Audit Systems Framework
+                </div>
+                <div class="flex flex-wrap justify-center gap-8 text-[11px] uppercase tracking-widest font-medium">
+                    <a href="#" class="hover:text-white transition">Terms of Use</a>
+                    <a href="#" class="hover:text-white transition">Privacy & Cookies</a>
+                    <a href="#" class="hover:text-white transition">Manage Cookie Preferences</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
